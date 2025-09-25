@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employees table</title>
+    <script src="https://kit.fontawesome.com/7edca14a1d.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">
+            <a href="https://igorportyanko.github.io/Homework_manager">
+                <img src="./img/javascript.webp" alt="Logo">
+            </a>
+        </div>
+        <h1>JavaScript</h1>
+    </header>
+    <div class="container">
+        <main class="main">
+
+            <table id="sortableTable">
+                <thead>
+                    <tr>
+                        <th class="sortable" data-column="0" data-type="text">Ім'я</th>
+                        <th class="sortable" data-column="1" data-type="text">Посада</th>
+                        <th class="sortable" data-column="2" data-type="number">Вік</th>
+                        <th class="sortable" data-column="3" data-type="number">Зарплата (₴)</th>
+                        <th class="sortable" data-column="4" data-type="text">Відділ</th>
+                        <th class="sortable" data-column="5" data-type="date">Дата прийому</th>
+                        <th class="sortable" data-column="6" data-type="number">Рейтинг</th>
+                    </tr>
+                </thead>
+                <tbody id="sortableTableBody">
+
+                </tbody>
+            </table>
+
+        </main>
+    </div>
+    <script type="module" src="./js/main.js"></script>
+</body>
+
+</html>
